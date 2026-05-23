@@ -23,6 +23,9 @@ venv/
 .idea/
 .vscode/
 
+# Claude Code per-user local settings (churns every session)
+**/.claude/settings.local.json
+
 # Runtime state for session_6 agent
 session_6/state/
 session_6/sandbox/
